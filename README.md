@@ -7,7 +7,7 @@ FileTree/
 ├── Me/                     # SYNCED: small, irreplaceable, personal
 │   ├── Docs/               # Official records by category
 │   │   ├── Academic/  Family/  Letters/  Medical/  Professional/  Travel/
-│   │   ├── Identity/       # IDs/ DisplayPictures/ Document_Set/
+│   │   ├── Identity/       # IDs/ Display_Pictures/ Document_Set/
 │   │   ├── Legal/          # Contracts/ Licenses_and_Certificates/ Marriage/
 │   │   └── Financial/      # Acquisitions/ Assets/ Earning/ Investments/ Loans/ Salary/ Taxes/
 │   ├── Notes/              # Obsidian vault (structure lives inside it)
