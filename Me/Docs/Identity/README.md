@@ -1,3 +1,7 @@
 # Identity - Personal Identity Records
 
-CNIC, passport, birth certificate, display pictures and other identity documents.
+## Subfolders
+
+- IDs/              - CNIC, passport, birth certificate, signature scans
+- DisplayPictures/  - Profile and passport-size photos
+- Document_Set/     - Compiled sets of identity documents ready to submit

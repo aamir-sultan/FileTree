@@ -6,9 +6,10 @@ FileTree/
 ├── Inbox/                  # Landing zone, sort weekly
 ├── Me/                     # SYNCED: small, irreplaceable, personal
 │   ├── Docs/               # Official records by category
-│   │   ├── Academic/  Family/  Identity/  Legal/  Letters/
-│   │   ├── Medical/  Professional/  Travel/
-│   │   └── Financial/      # Acquisitions/ Loans/ Taxes/
+│   │   ├── Academic/  Family/  Letters/  Medical/  Professional/  Travel/
+│   │   ├── Identity/       # IDs/ DisplayPictures/ Document_Set/
+│   │   ├── Legal/          # Contracts/ Licenses_and_Certificates/ Marriage/
+│   │   └── Financial/      # Acquisitions/ Assets/ Earning/ Investments/ Loans/ Salary/ Taxes/
 │   ├── Notes/              # Obsidian vault (structure lives inside it)
 │   ├── Writings/           # What I authored: Papers/ Poetry/ Slides/ Thesis/
 │   ├── Library/            # What others wrote, by subject: ASIC/ UVM/ Python/ Fiction/ ...
